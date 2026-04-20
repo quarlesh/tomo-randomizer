@@ -97,66 +97,71 @@ export default function Home() {
   return (
     <div>
       <div className="flex flex-col items-center font-VarelaRound">
-        <Image src={logo} alt="TLLD Randomizer Logo" height={300} loading="eager" />
-        <div className="bg-background text-darktext rounded-xl p-4 w-8/10 flex flex-col items-center">
+        <Image
+          src={logo}
+          alt="TLLD Randomizer Logo"
+          height={300}
+          loading="eager"
+        />
+        <div className="bg-background text-darktext rounded-xl p-4 sm:w-8/10 w-9/10 flex flex-col items-center">
           <div className="font-bold text-lg">Name: {name}</div>
           <div className="font-bold text-lg">
             Birthday: {birthday?.date} Age: {birthday?.age}
           </div>
-          <div className="bg-container flex flex-row gap-3 p-3 m-1 rounded-xl w-1/2">
-            <div className="font-bold pr-15">Movement</div> Slow
-            <div className="grid grid-cols-8 gap-2 text-lighttext">
+          <div className="bg-container flex flex-row gap-2 sm:gap-3 p-1 sm:p-3 m-1 rounded-xl md:w-99/100 lg:w-1/2 w-99/100 items-center">
+            <div className="font-bold sm:pr-15">Movement</div> Slow
+            <div className="grid grid-cols-8 sm:gap-2 gap-3 text-lighttext sm:text-base text-xs">
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 1 ? "bg-checked" : "bg-one"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 1 ? "bg-checked" : "bg-one"}`}
               >
                 {personality?.movement == 1 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 2 ? "bg-checked" : "bg-two"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 2 ? "bg-checked" : "bg-two"}`}
               >
                 {personality?.movement == 2 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 3 ? "bg-checked" : "bg-three"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 3 ? "bg-checked" : "bg-three"}`}
               >
                 {personality?.movement == 3 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 4 ? "bg-checked" : "bg-four"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 4 ? "bg-checked" : "bg-four"}`}
               >
                 {personality?.movement == 4 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 5 ? "bg-checked" : "bg-five"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 5 ? "bg-checked" : "bg-five"}`}
               >
                 {personality?.movement == 5 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 6 ? "bg-checked" : "bg-six"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 6 ? "bg-checked" : "bg-six"}`}
               >
                 {personality?.movement == 6 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 7 ? "bg-checked" : "bg-seven"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 7 ? "bg-checked" : "bg-seven"}`}
               >
                 {personality?.movement == 7 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.movement == 8 ? "bg-checked" : "bg-eight"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.movement == 8 ? "bg-checked" : "bg-eight"}`}
               >
                 {personality?.movement == 8 && (
                   <FontAwesomeIcon icon={faCheck} />
@@ -165,152 +170,152 @@ export default function Home() {
             </div>
             Quick
           </div>
-          <div className="bg-container flex flex-row gap-3 p-3 m-1 rounded-xl w-1/2">
-            <div className="font-bold pr-15">Speech</div> Polite
-            <div className="grid grid-cols-8 gap-2 text-lighttext">
+          <div className="bg-container flex flex-row gap-2 sm:gap-3 p-1 sm:p-3 m-1 rounded-xl md:w-99/100 lg:w-1/2 w-99/100 items-center">
+            <div className="font-bold sm:pr-15">Speech</div> Polite
+            <div className="grid grid-cols-8 sm:gap-2 gap-3 text-lighttext sm:text-base text-xs">
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 1 ? "bg-checked" : "bg-one"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 1 ? "bg-checked" : "bg-one"}`}
               >
                 {personality?.speech == 1 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 2 ? "bg-checked" : "bg-two"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 2 ? "bg-checked" : "bg-two"}`}
               >
                 {personality?.speech == 2 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 3 ? "bg-checked" : "bg-three"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 3 ? "bg-checked" : "bg-three"}`}
               >
                 {personality?.speech == 3 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 4 ? "bg-checked" : "bg-four"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 4 ? "bg-checked" : "bg-four"}`}
               >
                 {personality?.speech == 4 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 5 ? "bg-checked" : "bg-five"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 5 ? "bg-checked" : "bg-five"}`}
               >
                 {personality?.speech == 5 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 6 ? "bg-checked" : "bg-six"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 6 ? "bg-checked" : "bg-six"}`}
               >
                 {personality?.speech == 6 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 7 ? "bg-checked" : "bg-seven"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 7 ? "bg-checked" : "bg-seven"}`}
               >
                 {personality?.speech == 7 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.speech == 8 ? "bg-checked" : "bg-eight"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.speech == 8 ? "bg-checked" : "bg-eight"}`}
               >
                 {personality?.speech == 8 && <FontAwesomeIcon icon={faCheck} />}
               </div>
             </div>
             Honest
           </div>
-          <div className="bg-container flex flex-row gap-3 p-3 m-1 rounded-xl w-1/2">
-            <div className="font-bold pr-15">Energy</div> Flat
-            <div className="grid grid-cols-8 gap-2 text-lighttext">
+          <div className="bg-container flex flex-row gap-2 sm:gap-3 p-1 sm:p-3 m-1 rounded-xl md:w-99/100 lg:w-1/2 w-99/100 items-center">
+            <div className="font-bold sm:pr-15">Energy</div> Flat
+            <div className="grid grid-cols-8 sm:gap-2 gap-3 text-lighttext sm:text-base text-xs">
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 1 ? "bg-checked" : "bg-one"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 1 ? "bg-checked" : "bg-one"}`}
               >
                 {personality?.energy == 1 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 2 ? "bg-checked" : "bg-two"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 2 ? "bg-checked" : "bg-two"}`}
               >
                 {personality?.energy == 2 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 3 ? "bg-checked" : "bg-three"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 3 ? "bg-checked" : "bg-three"}`}
               >
                 {personality?.energy == 3 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 4 ? "bg-checked" : "bg-four"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 4 ? "bg-checked" : "bg-four"}`}
               >
                 {personality?.energy == 4 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 5 ? "bg-checked" : "bg-five"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 5 ? "bg-checked" : "bg-five"}`}
               >
                 {personality?.energy == 5 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 6 ? "bg-checked" : "bg-six"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 6 ? "bg-checked" : "bg-six"}`}
               >
                 {personality?.energy == 6 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 7 ? "bg-checked" : "bg-seven"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 7 ? "bg-checked" : "bg-seven"}`}
               >
                 {personality?.energy == 7 && <FontAwesomeIcon icon={faCheck} />}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.energy == 8 ? "bg-checked" : "bg-eight"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.energy == 8 ? "bg-checked" : "bg-eight"}`}
               >
                 {personality?.energy == 8 && <FontAwesomeIcon icon={faCheck} />}
               </div>
             </div>
             Varied
           </div>
-          <div className="bg-container flex flex-row gap-3 p-3 m-1 rounded-xl w-1/2">
-            <div className="font-bold pr-15">Thinking</div> Serious
-            <div className="grid grid-cols-8 gap-2 text-lighttext">
+          <div className="bg-container flex flex-row gap-2 sm:gap-3 p-1 sm:p-3 m-1 rounded-xl md:w-99/100 lg:w-1/2 w-99/100 items-center">
+            <div className="font-bold sm:pr-15">Thinking</div> Serious
+            <div className="grid grid-cols-8 sm:gap-2 gap-3 text-lighttext sm:text-base text-xs">
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 1 ? "bg-checked" : "bg-one"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 1 ? "bg-checked" : "bg-one"}`}
               >
                 {personality?.thinking == 1 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 2 ? "bg-checked" : "bg-two"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 2 ? "bg-checked" : "bg-two"}`}
               >
                 {personality?.thinking == 2 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 3 ? "bg-checked" : "bg-three"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 3 ? "bg-checked" : "bg-three"}`}
               >
                 {personality?.thinking == 3 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 4 ? "bg-checked" : "bg-four"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 4 ? "bg-checked" : "bg-four"}`}
               >
                 {personality?.thinking == 4 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 5 ? "bg-checked" : "bg-five"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 5 ? "bg-checked" : "bg-five"}`}
               >
                 {personality?.thinking == 5 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 6 ? "bg-checked" : "bg-six"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 6 ? "bg-checked" : "bg-six"}`}
               >
                 {personality?.thinking == 6 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 7 ? "bg-checked" : "bg-seven"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 7 ? "bg-checked" : "bg-seven"}`}
               >
                 {personality?.thinking == 7 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.thinking == 8 ? "bg-checked" : "bg-eight"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.thinking == 8 ? "bg-checked" : "bg-eight"}`}
               >
                 {personality?.thinking == 8 && (
                   <FontAwesomeIcon icon={faCheck} />
@@ -319,60 +324,60 @@ export default function Home() {
             </div>
             Chill
           </div>
-          <div className="bg-container flex flex-row gap-3 p-3 m-1 rounded-xl w-1/2">
-            <div className="font-bold pr-15">Overall</div> Normal
-            <div className="grid grid-cols-8 gap-2 text-lighttext">
+          <div className="bg-container flex flex-row gap-2 sm:gap-3 p-1 sm:p-3 m-1 rounded-xl md:w-99/100 lg:w-1/2 w-99/100 items-center">
+            <div className="font-bold sm:pr-15">Overall</div> Normal
+            <div className="grid grid-cols-8 sm:gap-2 gap-3 text-lighttext sm:text-base text-xs">
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 1 ? "bg-checked" : "bg-one"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 1 ? "bg-checked" : "bg-one"}`}
               >
                 {personality?.overall == 1 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 2 ? "bg-checked" : "bg-two"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 2 ? "bg-checked" : "bg-two"}`}
               >
                 {personality?.overall == 2 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 3 ? "bg-checked" : "bg-three"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 3 ? "bg-checked" : "bg-three"}`}
               >
                 {personality?.overall == 3 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 4 ? "bg-checked" : "bg-four"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 4 ? "bg-checked" : "bg-four"}`}
               >
                 {personality?.overall == 4 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 5 ? "bg-checked" : "bg-five"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 5 ? "bg-checked" : "bg-five"}`}
               >
                 {personality?.overall == 5 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 6 ? "bg-checked" : "bg-six"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 6 ? "bg-checked" : "bg-six"}`}
               >
                 {personality?.overall == 6 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 7 ? "bg-checked" : "bg-seven"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 7 ? "bg-checked" : "bg-seven"}`}
               >
                 {personality?.overall == 7 && (
                   <FontAwesomeIcon icon={faCheck} />
                 )}
               </div>
               <div
-                className={`rounded-sm w-5 h-5 aspect-square ${personality?.overall == 8 ? "bg-checked" : "bg-eight"}`}
+                className={`rounded-sm sm:w-5 w-4 sm:h-5 h-4 aspect-square ${personality?.overall == 8 ? "bg-checked" : "bg-eight"}`}
               >
                 {personality?.overall == 8 && (
                   <FontAwesomeIcon icon={faCheck} />
