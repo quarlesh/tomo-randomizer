@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "TomoRandomizer",
+  title: "Tomodachi Randomizer",
   description: "Randomizer for Tomodachi Life: Living the Dream",
 };
 
@@ -31,7 +31,10 @@ export default function RootLayout({
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       </head>
-      <body className="min-h-full flex flex-col bg-container">{children}</body>
+      <body className="min-h-full flex flex-col bg-container">
+        <Analytics />
+        {children}
+      </body>
     </html>
   );
 }
