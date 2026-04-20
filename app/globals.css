@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Datatype:wght@100..900&family=Varela+Round&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-one: #71cf91;
+  --color-two: #8ae2a5;
+  --color-three: #a8eab9;
+  --color-four: #c1eacf;
+  --color-five: #fdcb96;
+  --color-six: #fcbc75;
+  --color-seven: #fbad54;
+  --color-eight: #fda036;
+  --color-checked: #fa5500;
+  --color-container: #fcf0ca;
+  --color-darktext: #071c32;
+  --color-lighttext: #fbfbfb;
+  --color-button: #fe7e01;
+  --color-background: #febf01;
+  --font-VarelaRound: "Varela Round", sans-serif;
+}
+
+.buyButton {
+  display: inline-flex;
+  align-items: center;
+  color: #fbfbfb;
+  background-color: #fe7e01;
+  border-radius: 5px;
+  border: 1px solid transparent;
+  padding: 0.5rem;
+  font-size: 1rem;
+  letter-spacing: 0.6px;
+}
+
+
+.coffeeImage {
+  height: 2vh;
+  box-shadow: none;
+  border: none;
+  vertical-align: middle;
+}
+
+.coffeeButtonText {
+  margin-left: 15px;
+  font-size: 0.8rem;
+  vertical-align: middle;
+}
